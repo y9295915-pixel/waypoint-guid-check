@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="Waypoint GUID Check example" xmlns:opencpn="http://www.opencpn.org">
+  <wpt lat="0.0100" lon="0.0200"><name>Example A</name>
+    <extensions><opencpn:guid>11111111-0000-4000-8000-000000000001</opencpn:guid></extensions>
+  </wpt>
+</gpx>

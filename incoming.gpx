@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="Waypoint GUID Check example" xmlns:opencpn="http://www.opencpn.org">
+  <wpt lat="0.01" lon="0.02"><name>Example A</name>
+    <extensions><opencpn:guid>11111111-0000-4000-8000-000000000002</opencpn:guid></extensions>
+  </wpt>
+  <rte><name>Example route</name>
+    <rtept lat="0.0300" lon="0.0200"><name>Example B</name>
+      <extensions><opencpn:guid>11111111-0000-4000-8000-000000000001</opencpn:guid></extensions>
+    </rtept>
+    <rtept lat="0.0400" lon="0.0200"><name>Unknown ID</name></rtept>
+  </rte>
+</gpx>
